@@ -2757,9 +2757,9 @@ Review these against §7 of the plan (one canonical Spanish term per English ter
 | Space Ring | Anillo Espacial |
 | Spear of Destiny | Lanza del Destino |
 | Speed Readers | Gafas de lectura rápida |
-| Spehre 23 | Esfera 23 |
 | Spellbook of Elemental Summoning | Libro de hechizos de invocación elemental |
 | Spellbook of the Amber Mage | Libro de hechizos del mago del ámbar |
+| Sphere 23 | Esfera 23 |
 | Spirit Reflecting Knife | Cuchillo reflejaespíritus |
 | Staff of Black Iron | Báculo de hierro negro |
 | Staff of Healing | Báculo de curación |
